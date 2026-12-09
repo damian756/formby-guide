@@ -1,5 +1,6 @@
 import "dotenv/config";
-import { Pool } from "@neondatabase/serverless";
+// pg reaches Neon and our own database server alike (the move off Neon, Dec 2026).
+import { Pool } from "pg";
 
 async function main() {
   const pool = new Pool({ connectionString: process.env.DATABASE_URL });
