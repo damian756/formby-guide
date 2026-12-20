@@ -198,6 +198,8 @@ const SLOT_LIST: AdSlotDef[] = [
   post("ainsdale-beach-walk-from-formby", "Formby to Ainsdale Walk"),
   post("formby-nt-autumn-visit", "Formby in Autumn"),
   post("prehistoric-footprints-formby-point", "Prehistoric Footprints"),
+  post("formby-beach-by-train", "Formby Beach by Train"),
+  post("freshfield-dune-heath", "Freshfield Dune Heath"),
 ];
 
 export const AD_SLOTS: Record<string, AdSlotDef> = Object.fromEntries(SLOT_LIST.map((s) => [s.id, s]));

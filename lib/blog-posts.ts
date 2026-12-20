@@ -580,6 +580,32 @@ export const BLOG_POSTS: BlogPost[] = [
     metaTitle: "Prehistoric Footprints at Formby Point: A Visitor's Guide",
     metaDescription: "The footprint beds at Formby Point record people, red deer, aurochs, wolves and cranes from 9,000 to 1,000 years ago. What they are and how to visit Formby beach from Lifeboat Road.",
   },
+  {
+    slug: "formby-beach-by-train",
+    title: "Formby Beach by Train: Which Station to Use",
+    excerpt: "Merseyrail stops at two stations for the National Trust's beach and pinewoods at Formby. Which one to use, the walk from each, how often the trains run and what to know before you set off.",
+    author: "Clare",
+    date: "December 20, 2026",
+    readTime: "5 min read",
+    categorySlug: "walks",
+    gradient: "linear-gradient(135deg, #1A5C3A 0%, #2E8A6E 100%)",
+    image: "/formby-beach-sign.jpg",
+    metaTitle: "Formby Beach by Train: Freshfield or Formby Station?",
+    metaDescription: "Getting to Formby beach on Merseyrail: Formby station for Lifeboat Road and the boardwalk, Freshfield for Victoria Road and the woods. The walk from each, train times and what to know.",
+  },
+  {
+    slug: "freshfield-dune-heath",
+    title: "Freshfield Dune Heath: A Walk on Formby's Rare Coastal Heath",
+    excerpt: "An 8-hectare Wildlife Trust reserve a short walk from Freshfield station, with gorse, heather, grazing animals and more than 1,000 recorded species. What it is, how to get there and what to look for.",
+    author: "Clare",
+    date: "December 20, 2026",
+    readTime: "5 min read",
+    categorySlug: "walks",
+    gradient: "linear-gradient(135deg, #1A5C3A 0%, #2E8A6E 100%)",
+    image: "/ainsdale-dunes-pinewoods-panorama.webp",
+    metaTitle: "Freshfield Dune Heath, Formby: A Walker's Guide",
+    metaDescription: "Freshfield Dune Heath is a Wildlife Trust nature reserve near Freshfield station: rare lowland dune heath, grazing animals and paths that link to longer walks. How to get there and what to know.",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

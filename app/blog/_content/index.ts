@@ -43,6 +43,8 @@ import FormbyNTAutumn from "./formby-nt-autumn-visit";
 import FormbyDayTripManchester from "./formby-day-trip-from-manchester";
 import FormbyInWinter from "./formby-in-winter";
 import PrehistoricFootprints from "./prehistoric-footprints-formby-point";
+import FormbyBeachByTrain from "./formby-beach-by-train";
+import FreshfieldDuneHeath from "./freshfield-dune-heath";
 
 export const POST_COMPONENTS: Record<string, ComponentType> = {
   "things-to-do-formby-half-term": HalfTerm,
@@ -84,6 +86,8 @@ export const POST_COMPONENTS: Record<string, ComponentType> = {
   "formby-day-trip-from-manchester": FormbyDayTripManchester,
   "formby-in-winter": FormbyInWinter,
   "prehistoric-footprints-formby-point": PrehistoricFootprints,
+  "formby-beach-by-train": FormbyBeachByTrain,
+  "freshfield-dune-heath": FreshfieldDuneHeath,
 };
 
 // Sponsored articles: body only (paragraphs, headings, SponsorLink), no page
