@@ -122,11 +122,11 @@ export default function PostContent() {
                     </div>
                   </div>
                   <ul className="space-y-1.5 text-sm text-gray-700">
-                    <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-[#2E6B3E] mt-0.5 shrink-0" /><span>Liverpool Central → Formby: <strong>25 minutes</strong></span></li>
-                    <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-[#2E6B3E] mt-0.5 shrink-0" /><span>Trains run every 15–20 minutes</span></li>
+                    <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-[#2E6B3E] mt-0.5 shrink-0" /><span>Liverpool Central → Formby: <strong>about 30 minutes</strong></span></li>
+                    <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-[#2E6B3E] mt-0.5 shrink-0" /><span>Trains every 15 minutes, Monday to Saturday, for most of the day (every 30 on Sundays)</span></li>
                     <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-[#2E6B3E] mt-0.5 shrink-0" /><span>No car. No parking faff. Walk straight off the train.</span></li>
                   </ul>
-                  <p className="text-xs text-gray-400 mt-3">Formby station is on Station Road, L37 4AN. 15-min walk or short taxi to the beach.</p>
+                  <p className="text-xs text-gray-400 mt-3">Formby station&apos;s postcode is L37 2JF. From there it&apos;s about 2km, 25 to 30 minutes on foot, to the Lifeboat Road car park, where the boardwalk to the beach starts. Or take a short taxi.</p>
                 </div>
                 <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
                   <div className="flex items-center gap-3 mb-3">
